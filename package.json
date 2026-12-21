@@ -1,0 +1,15 @@
+{
+  "name": "strike-front",
+  "version": "0.2.0",
+  "description": "STRIKE FRONT — Multiplayer Online FPS",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "ws": "^8.18.0",
+    "three": "0.170.0"
+  }
+}
